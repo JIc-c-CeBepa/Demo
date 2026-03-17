@@ -1,0 +1,90 @@
+## =========================
+## .NET / Visual Studio
+## =========================
+
+# Build results
+bin/
+obj/
+out/
+
+# VS files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / VS Code
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+## =========================
+## ASP.NET Core
+## =========================
+
+# Published files
+publish/
+*.publishproj
+
+# wwwroot generated content (если есть)
+wwwroot/lib/
+wwwroot/dist/
+
+# Secrets
+appsettings.Development.json
+appsettings.*.Development.json
+secrets.json
+
+# User secrets
+**/secrets.json
+
+# IIS / Hosting
+*.vspscc
+*.vssscc
+
+## =========================
+## NuGet
+## =========================
+
+# Packages
+*.nupkg
+*.snupkg
+packages/
+.nuget/packages/
+
+# Restore files
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+## =========================
+## Entity Framework
+## =========================
+
+# Migrations snapshots (по желанию — иногда оставляют)
+# Migrations/*
+
+## =========================
+## Node (если вдруг фронт будет)
+## =========================
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+## =========================
+## Misc
+## =========================
+
+*.tmp
+*.cache
+*.bak
+*.swp

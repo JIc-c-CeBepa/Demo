@@ -1,0 +1,97 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C \u0411\u0430\u0440\u0430\u043D\u043E\u0432\\Desktop\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\\u041D\u0430\u0431\u0438\u0435\u0432\u0430\\Demo\\StrikeBallRazor\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E3FA1031-AD14-4780-A049-57B0F586EB96}|StrikeBallRazor\\StrikeBallRazor.csproj|c:\\users\\\u0430\u0440\u0442\u0451\u043C \u0431\u0430\u0440\u0430\u043D\u043E\u0432\\desktop\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\\u043D\u0430\u0431\u0438\u0435\u0432\u0430\\demo\\strikeballrazor\\strikeballrazor\\pages\\adminorders.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3FA1031-AD14-4780-A049-57B0F586EB96}|StrikeBallRazor\\StrikeBallRazor.csproj|solutionrelative:strikeballrazor\\pages\\adminorders.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3FA1031-AD14-4780-A049-57B0F586EB96}|StrikeBallRazor\\StrikeBallRazor.csproj|c:\\users\\\u0430\u0440\u0442\u0451\u043C \u0431\u0430\u0440\u0430\u043D\u043E\u0432\\desktop\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\\u043D\u0430\u0431\u0438\u0435\u0432\u0430\\demo\\strikeballrazor\\strikeballrazor\\pages\\adminorders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E3FA1031-AD14-4780-A049-57B0F586EB96}|StrikeBallRazor\\StrikeBallRazor.csproj|solutionrelative:strikeballrazor\\pages\\adminorders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3FA1031-AD14-4780-A049-57B0F586EB96}|StrikeBallRazor\\StrikeBallRazor.csproj|c:\\users\\\u0430\u0440\u0442\u0451\u043C \u0431\u0430\u0440\u0430\u043D\u043E\u0432\\desktop\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\\u043D\u0430\u0431\u0438\u0435\u0432\u0430\\demo\\strikeballrazor\\strikeballrazor\\pages\\admingoods.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E3FA1031-AD14-4780-A049-57B0F586EB96}|StrikeBallRazor\\StrikeBallRazor.csproj|solutionrelative:strikeballrazor\\pages\\admingoods.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3FA1031-AD14-4780-A049-57B0F586EB96}|StrikeBallRazor\\StrikeBallRazor.csproj|c:\\users\\\u0430\u0440\u0442\u0451\u043C \u0431\u0430\u0440\u0430\u043D\u043E\u0432\\desktop\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\\u043D\u0430\u0431\u0438\u0435\u0432\u0430\\demo\\strikeballrazor\\strikeballrazor\\pages\\admingoods.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3FA1031-AD14-4780-A049-57B0F586EB96}|StrikeBallRazor\\StrikeBallRazor.csproj|solutionrelative:strikeballrazor\\pages\\admingoods.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 334,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdminGoods.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C \u0411\u0430\u0440\u0430\u043D\u043E\u0432\\Desktop\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\\u041D\u0430\u0431\u0438\u0435\u0432\u0430\\Demo\\StrikeBallRazor\\StrikeBallRazor\\Pages\\AdminGoods.cshtml.cs",
+              "RelativeDocumentMoniker": "StrikeBallRazor\\Pages\\AdminGoods.cshtml.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C \u0411\u0430\u0440\u0430\u043D\u043E\u0432\\Desktop\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\\u041D\u0430\u0431\u0438\u0435\u0432\u0430\\Demo\\StrikeBallRazor\\StrikeBallRazor\\Pages\\AdminGoods.cshtml.cs",
+              "RelativeToolTip": "StrikeBallRazor\\Pages\\AdminGoods.cshtml.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAkwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T12:16:50.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdminGoods.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C \u0411\u0430\u0440\u0430\u043D\u043E\u0432\\Desktop\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\\u041D\u0430\u0431\u0438\u0435\u0432\u0430\\Demo\\StrikeBallRazor\\StrikeBallRazor\\Pages\\AdminGoods.cshtml",
+              "RelativeDocumentMoniker": "StrikeBallRazor\\Pages\\AdminGoods.cshtml",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C \u0411\u0430\u0440\u0430\u043D\u043E\u0432\\Desktop\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\\u041D\u0430\u0431\u0438\u0435\u0432\u0430\\Demo\\StrikeBallRazor\\StrikeBallRazor\\Pages\\AdminGoods.cshtml",
+              "RelativeToolTip": "StrikeBallRazor\\Pages\\AdminGoods.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAB4AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-12T12:11:58.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdminOrders.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C \u0411\u0430\u0440\u0430\u043D\u043E\u0432\\Desktop\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\\u041D\u0430\u0431\u0438\u0435\u0432\u0430\\Demo\\StrikeBallRazor\\StrikeBallRazor\\Pages\\AdminOrders.cshtml.cs",
+              "RelativeDocumentMoniker": "StrikeBallRazor\\Pages\\AdminOrders.cshtml.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C \u0411\u0430\u0440\u0430\u043D\u043E\u0432\\Desktop\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\\u041D\u0430\u0431\u0438\u0435\u0432\u0430\\Demo\\StrikeBallRazor\\StrikeBallRazor\\Pages\\AdminOrders.cshtml.cs",
+              "RelativeToolTip": "StrikeBallRazor\\Pages\\AdminOrders.cshtml.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAswEkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T12:07:20.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdminOrders.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C \u0411\u0430\u0440\u0430\u043D\u043E\u0432\\Desktop\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\\u041D\u0430\u0431\u0438\u0435\u0432\u0430\\Demo\\StrikeBallRazor\\StrikeBallRazor\\Pages\\AdminOrders.cshtml",
+              "RelativeDocumentMoniker": "StrikeBallRazor\\Pages\\AdminOrders.cshtml",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C \u0411\u0430\u0440\u0430\u043D\u043E\u0432\\Desktop\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\\u041D\u0430\u0431\u0438\u0435\u0432\u0430\\Demo\\StrikeBallRazor\\StrikeBallRazor\\Pages\\AdminOrders.cshtml",
+              "RelativeToolTip": "StrikeBallRazor\\Pages\\AdminOrders.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAIwD4AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-12T12:07:19.696Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
